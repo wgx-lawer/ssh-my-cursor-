@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>王广鑫律师简历</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Arial Black', Arial, sans-serif;
+    background: #f5f0e8;
+    color: #1a1a1a;
+    padding: 40px 20px;
+  }
+  .container { max-width: 860px; margin: 0 auto; }
+
+  .header {
+    background: #ffdd00;
+    border: 4px solid #1a1a1a;
+    box-shadow: 8px 8px 0 #1a1a1a;
+    padding: 40px;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  .avatar {
+    width: 120px;
+    height: 120px;
+    background: #1a1a1a;
+    border: 4px solid #1a1a1a;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    color: #ffdd00;
+    font-weight: 900;
+  }
+  .header-info h1 {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    line-height: 1;
+  }
+  .header-info .title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 8px;
+    background: #1a1a1a;
+    color: #ffdd00;
+    display: inline-block;
+    padding: 4px 12px;
+  }
+  .header-info .contact {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #555;
+  }
+
+  .section {
+    background: #fff;
+    border: 4px solid #1a1a1a;
+    box-shadow: 6px 6px 0 #1a1a1a;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+  }
+  .section-title {
+    font-size: 22px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 4px solid #1a1a1a;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-title .icon {
+    background: #ffdd00;
+    border: 3px solid #1a1a1a;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+  }
+
+  .edu-item, .exp-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .edu-item .left h3, .exp-item .left h3 {
+    font-size: 18px;
+    font-weight: 900;
+  }
+  .edu-item .left p, .exp-item .left p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    margin-top: 4px;
+  }
+  .date-badge {
+    background: #1a1a1a;
+    color: #ffdd00;
+    font-size: 13px;
+    font-weight: 900;
+    padding: 4px 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 4px;
+  }
+  .tag {
+    background: #ffdd00;
+    border: 3px solid #1a1a1a;
+    font-size: 14px;
+    font-weight: 900;
+    padding: 6px 14px;
+    box-shadow: 3px 3px 0 #1a1a1a;
+    transition: transform 0.1s, box-shadow 0.1s;
+    cursor: default;
+  }
+  .tag:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0 #1a1a1a;
+  }
+  .tag.alt {
+    background: #ff6b6b;
+    color: #fff;
+  }
+  .tag.blue {
+    background: #4ecdc4;
+  }
+
+  .profile-text {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.8;
+    color: #333;
+  }
+  .profile-text strong {
+    background: #ffdd00;
+    padding: 0 4px;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .skill-item {
+    border: 3px solid #1a1a1a;
+    padding: 14px 16px;
+    background: #f5f0e8;
+  }
+  .skill-item h4 {
+    font-size: 14px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+  .skill-bar {
+    height: 12px;
+    background: #ddd;
+    border: 2px solid #1a1a1a;
+    position: relative;
+  }
+  .skill-fill {
+    height: 100%;
+    background: #ffdd00;
+    border-right: 2px solid #1a1a1a;
+  }
+  .skill-fill.red { background: #ff6b6b; }
+  .skill-fill.teal { background: #4ecdc4; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+  @media (max-width: 600px) {
+    .header { flex-direction: column; gap: 20px; }
+    .header-info h1 { font-size: 32px; }
+    .two-col, .skills-grid { grid-template-columns: 1fr; }
+    .edu-item, .exp-item { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="avatar">王</div>
+    <div class="header-info">
+      <h1>王广鑫</h1>
+      <div class="title">执业律师 · ATTORNEY AT LAW</div>
+      <div class="contact" style="margin-top:14px; line-height:2;">
+        📍 中国 &nbsp;|&nbsp; ⚖️ 执业律师证持证人<br>
+        🎓 山东大学 · 法学学士
+      </div>
+    </div>
+  </div>
+
+  <!-- Profile -->
+  <div class="section">
+    <div class="section-title"><span class="icon">👤</span>个人简介</div>
+    <p class="profile-text">
+      专注于<strong>民事纠纷</strong>、<strong>经济纠纷</strong>、<strong>知识产权</strong>及<strong>不良资产</strong>等核心法律领域，
+      具备扎实的法学理论基础与丰富的实务经验。毕业于<strong>山东大学法学院</strong>，
+      秉持专业、严谨、高效的执业理念，致力于为当事人提供全方位的法律服务与权益保障。
+    </p>
+  </div>
+
+  <!-- Practice Areas -->
+  <div class="section">
+    <div class="section-title"><span class="icon">⚖️</span>业务领域</div>
+    <div class="tags">
+      <span class="tag">民事纠纷</span>
+      <span class="tag">经济纠纷</span>
+      <span class="tag alt">知识产权</span>
+      <span class="tag alt">不良资产处置</span>
+      <span class="tag blue">合同纠纷</span>
+      <span class="tag blue">债权债务</span>
+      <span class="tag">婚姻纠纷</span>
+      <span class="tag">资产重组</span>
+    </div>
+  </div>
+
+  <!-- Education & Experience -->
+  <div class="two-col">
+    <div class="section">
+      <div class="section-title"><span class="icon">🎓</span>教育背景</div>
+      <div class="edu-item">
+        <div class="left">
+          <h3>山东大学</h3>
+          <p>法学院 · 法学学士</p>
+          <p style="margin-top:8px; font-size:13px; color:#888;">法学理论 / 民商法 / 诉讼法</p>
+        </div>
+        <div class="date-badge">本科</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span class="icon">📜</span>资质证书</div>
+      <div class="tags" style="flex-direction:column; gap:12px;">
+        <div class="tag" style="display:block;">⚖️ 中华人民共和国律师执业证</div>
+        <div class="tag blue" style="display:block;">📋 法律职业资格证书</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core Skills -->
+  <div class="section">
+    <div class="section-title"><span class="icon">💡</span>核心能力</div>
+    <div class="skills-grid">
+      <div class="skill-item">
+        <h4>民事诉讼</h4>
+        <div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div>
+      </div>
+      <div class="skill-item">
+        <h4>知识产权保护</h4>
+        <div class="skill-bar"><div class="skill-fill red" style="width:88%"></div></div>
+      </div>
+      <div class="skill-item">
+        <h4>不良资产处置</h4>
+        <div class="skill-bar"><div class="skill-fill teal" style="width:85%"></div></div>
+      </div>
+      <div class="skill-item">
+        <h4>经济纠纷解决</h4>
+        <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+      </div>
+      <div class="skill-item">
+        <h4>合同审查起草</h4>
+        <div class="skill-bar"><div class="skill-fill red" style="width:87%"></div></div>
+      </div>
+      <div class="skill-item">
+        <h4>法律风险防控</h4>
+        <div class="skill-bar"><div class="skill-fill teal" style="width:83%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Service Highlights -->
+  <div class="section">
+    <div class="section-title"><span class="icon">🏆</span>服务亮点</div>
+    <div style="display:grid; grid-template-columns: repeat(3,1fr); gap:14px;">
+      <div style="border:3px solid #1a1a1a; padding:18px; text-align:center; background:#ffdd00; box-shadow:4px 4px 0 #1a1a1a;">
+        <div style="font-size:28px; font-weight:900;">民事</div>
+        <div style="font-size:12px; font-weight:700; margin-top:4px;">纠纷代理</div>
+      </div>
+      <div style="border:3px solid #1a1a1a; padding:18px; text-align:center; background:#ff6b6b; color:#fff; box-shadow:4px 4px 0 #1a1a1a;">
+        <div style="font-size:28px; font-weight:900;">知产</div>
+        <div style="font-size:12px; font-weight:700; margin-top:4px;">权益保护</div>
+      </div>
+      <div style="border:3px solid #1a1a1a; padding:18px; text-align:center; background:#4ecdc4; box-shadow:4px 4px 0 #1a1a1a;">
+        <div style="font-size:28px; font-weight:900;">资产</div>
+        <div style="font-size:12px; font-weight:700; margin-top:4px;">不良处置</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
