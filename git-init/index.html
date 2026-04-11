@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人简历 Todo 应用</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Resume Dashboard</p>
+        <h1>你好，我是 <span>你的专属简历展示页</span></h1>
+        <p class="hero__desc">
+          这是一个结合个人简历介绍与 Todo 管理功能的网页，既能展示个人信息，也能规划职业成长目标。
+        </p>
+        <div class="hero__tags">
+          <span>前端开发</span>
+          <span>个人介绍</span>
+          <span>任务规划</span>
+        </div>
+      </div>
+      <div class="hero__card glass">
+        <h2>个人概览</h2>
+        <ul>
+          <li><strong>姓名：</strong>张晨</li>
+          <li><strong>职位方向：</strong>Web 前端开发工程师</li>
+          <li><strong>工作经验：</strong>3 年</li>
+          <li><strong>所在地：</strong>上海</li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="grid-layout">
+      <section class="panel glass profile">
+        <h2>关于我</h2>
+        <p>
+          我热爱网页设计与交互开发，擅长使用 HTML、CSS、JavaScript 构建美观且实用的网页界面。
+          我注重用户体验，喜欢把复杂需求拆解成清晰模块，并持续优化产品细节。
+        </p>
+      </section>
+
+      <section class="panel glass skills">
+        <h2>技能模块</h2>
+        <div class="skill-list">
+          <div class="skill-item">
+            <span>HTML5</span>
+            <div class="progress"><i style="width: 92%"></i></div>
+          </div>
+          <div class="skill-item">
+            <span>CSS3</span>
+            <div class="progress"><i style="width: 88%"></i></div>
+          </div>
+          <div class="skill-item">
+            <span>JavaScript</span>
+            <div class="progress"><i style="width: 84%"></i></div>
+          </div>
+          <div class="skill-item">
+            <span>UI 设计审美</span>
+            <div class="progress"><i style="width: 80%"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel glass experience">
+        <h2>项目经历</h2>
+        <div class="timeline">
+          <article>
+            <h3>企业官网改版</h3>
+            <p>负责页面重构、响应式适配与动效优化，提升页面访问体验与品牌视觉表现。</p>
+          </article>
+          <article>
+            <h3>后台管理系统</h3>
+            <p>参与权限模块、数据列表组件和可视化面板的前端实现，提高系统操作效率。</p>
+          </article>
+          <article>
+            <h3>个人作品集页面</h3>
+            <p>独立设计并开发个人展示站点，用于呈现技能、经历、项目与联系方式。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel glass contact">
+        <h2>联系方式</h2>
+        <ul class="contact-list">
+          <li>📧 邮箱：zhangchen@example.com</li>
+          <li>📱 电话：138-0000-0000</li>
+          <li>🌐 主页：www.portfolio-demo.com</li>
+          <li>📍 城市：上海市浦东新区</li>
+        </ul>
+      </section>
+
+      <section class="panel glass todo-panel">
+        <div class="todo-header">
+          <div>
+            <h2>职业成长 Todo</h2>
+            <p>记录与你的简历提升、技能成长、面试准备相关的任务。</p>
+          </div>
+          <span id="taskCount" class="task-count">0 项任务</span>
+        </div>
+
+        <form id="todoForm" class="todo-form">
+          <input id="todoInput" type="text" placeholder="例如：完善作品集首页设计" />
+          <button type="submit">添加任务</button>
+        </form>
+
+        <div class="todo-actions">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="active">未完成</button>
+          <button class="filter-btn" data-filter="completed">已完成</button>
+          <button id="clearCompleted" class="ghost-btn">清除已完成</button>
+        </div>
+
+        <ul id="todoList" class="todo-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
